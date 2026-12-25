@@ -4,6 +4,7 @@ export default {
   'perfectionist/sort-array-includes': ['error', { type: 'natural' }],
   'perfectionist/sort-arrays': 'off',
   'perfectionist/sort-classes': ['error', { type: 'natural' }],
+  'perfectionist/sort-constructor-parameters': 'off',
   'perfectionist/sort-decorators': ['error', { type: 'natural' }],
   'perfectionist/sort-enums': ['error', { type: 'natural' }],
   'perfectionist/sort-export-attributes': ['error', { type: 'natural' }],

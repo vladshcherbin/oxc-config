@@ -188,7 +188,7 @@ export default {
     }
   ],
   'no-unexpected-multiline': 'error',
-  'no-unmodified-loop-condition': 'error',
+  'no-unmodified-loop-condition': ['error', { checkConditionalExpressions: true }],
   'no-unneeded-ternary': ['error', { defaultAssignment: false }],
   // Handled by TypeScript
   'no-unreachable': 'off',

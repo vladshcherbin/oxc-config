@@ -51,8 +51,8 @@ Every existing rule of every plugin is declared — enabled ones as `error`, the
 | Plugin          | Declared  | `node` | `tanstack` |
 | --------------- | --------- | ------ | ---------- |
 | `eslint`        | 187 / 187 | 136    | 136        |
-| `typescript`    | 110 / 110 | 92     | 93         |
-| `perfectionist` | 23 / 23   | 20     | 20         |
+| `typescript`    | 113 / 113 | 95     | 96         |
+| `perfectionist` | 24 / 24   | 20     | 20         |
 | `stylistic`     | 96 / 96   | 58     | 73         |
 | `react`         | 85 / 85   | —      | 54         |
 | `jsx-a11y`      | 36 / 36   | —      | 34         |

@@ -11,7 +11,15 @@ export default {
   'perfectionist/sort-exports': ['error', { type: 'natural' }],
   'perfectionist/sort-heritage-clauses': ['error', { type: 'natural' }],
   'perfectionist/sort-import-attributes': ['error', { type: 'natural' }],
-  'perfectionist/sort-imports': ['error', { newlinesBetween: 0, type: 'natural' }],
+  'perfectionist/sort-imports': ['error', {
+    groups: [
+      'side-effect',
+      'builtin',
+      'external'
+    ],
+    newlinesBetween: 0,
+    type: 'natural'
+  }],
   'perfectionist/sort-interfaces': ['error', { type: 'natural' }],
   'perfectionist/sort-intersection-types': ['error', { type: 'natural' }],
   'perfectionist/sort-jsx-props': 'off',

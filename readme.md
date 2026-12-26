@@ -5,7 +5,7 @@ Shareable Oxlint configs with strict rules.
 ## Install
 
 ```sh
-npm install @shcherbin/oxc-config oxlint oxlint-tsgolint -D
+npm install oxlint tsrs @shcherbin/oxc-config -D
 ```
 
 ## Usage
@@ -40,7 +40,7 @@ Add a script to `package.json`:
 }
 ```
 
-Type-aware rules are enabled out of the box and run through `oxlint-tsgolint`.
+Type-aware rules are enabled out of the box and run through `tsrs`.
 
 Export the configs directly as shown above — wrapping them in `extends` currently loses `env` and rule options in Oxlint.
 

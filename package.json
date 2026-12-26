@@ -24,7 +24,7 @@
   },
   "peerDependencies": {
     "oxlint": "^1.99.0",
-    "oxlint-tsgolint": "^7.1.2000",
+    "tsrs": "^7.1.0",
     "typescript": "^7.1.2"
   },
   "devDependencies": {
@@ -32,8 +32,8 @@
     "@types/confusing-browser-globals": "^1.0.3",
     "@types/node": "^26.6.12",
     "oxlint": "^1.99.0",
-    "oxlint-tsgolint": "^7.1.2000",
     "tsdown": "^0.23.12",
+    "tsrs": "^7.1.0",
     "typescript": "^7.1.2"
   },
   "files": [

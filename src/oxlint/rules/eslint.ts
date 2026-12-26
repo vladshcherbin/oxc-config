@@ -219,7 +219,7 @@ export default {
   'no-warning-comments': 'error',
   // Handled by TypeScript
   'no-with': 'off',
-  'object-shorthand': ['error', 'always', { avoidExplicitReturnArrows: true, avoidQuotes: true }],
+  'object-shorthand': ['error', 'always', { avoidQuotes: true }],
   'one-var': ['error', 'never'],
   'operator-assignment': 'error',
   'prefer-arrow-callback': ['error', { allowUnboundThis: false }],
